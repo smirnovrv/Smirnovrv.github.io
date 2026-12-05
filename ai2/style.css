@@ -1515,16 +1515,6 @@
             max-width: 700px;
             margin: 0 auto;
         }
-        .hero-simple .badge {
-            display: inline-block;
-            background: #dcfce7;
-            color: #166534;
-            padding: 8px 20px;
-            border-radius: 40px;
-            font-weight: 600;
-            margin-top: 22px;
-            font-size: 16px;
-        }
 
         /* Визуальный разделитель */
         .divider {
