@@ -1710,3 +1710,132 @@ a {
 body {
     overflow-x: clip;
 }
+
+/* Six products. Copy stays; the block uses the same cards, type, and cobalt as the rest of the page. */
+
+.products-header {
+    max-width: none;
+    margin: 0 0 2.25rem;
+    text-align: left;
+}
+
+.products-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: fit-content;
+    margin: 0 0 1.15rem;
+    padding: 0;
+    border-radius: 0;
+    background: none;
+    color: var(--muted);
+    font-size: 0.95rem;
+    font-weight: 500;
+    letter-spacing: 0;
+}
+
+.products-eyebrow::before {
+    content: "";
+    width: 28px;
+    height: 1px;
+    background: var(--cobalt);
+    flex-shrink: 0;
+}
+
+.products-title {
+    max-width: 16ch;
+    margin: 0;
+    font-size: var(--h1);
+    font-weight: 800;
+    letter-spacing: -0.045em;
+    line-height: 0.98;
+    color: var(--ink);
+    background: none;
+    -webkit-text-fill-color: var(--ink);
+}
+
+.products-lead {
+    max-width: 38rem;
+    margin: 1.35rem 0 0;
+    font-size: var(--lead);
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--muted);
+}
+
+.products-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.product-card {
+    padding: 22px;
+    background: var(--ivory);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: none;
+}
+
+.product-card-num {
+    margin-bottom: 12px;
+    font-family: var(--mono);
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    color: var(--cobalt);
+}
+
+.product-card-title {
+    font-size: 1.2rem;
+    font-weight: 650;
+    letter-spacing: -0.02em;
+    line-height: 1.25;
+    color: var(--ink);
+}
+
+.product-card-text,
+.product-card-list li {
+    color: var(--muted);
+}
+
+.product-card-list li::before {
+    width: 6px;
+    height: 6px;
+    border-radius: 1px;
+    background: var(--cobalt);
+}
+
+.product-card-more,
+.product-card-more:hover,
+.products-note a,
+.products-note a:hover {
+    color: var(--cobalt);
+    font-weight: 600;
+}
+
+.products-note {
+    margin-top: 1.5rem;
+    text-align: left;
+    color: var(--muted);
+}
+
+#products .service-intro-actions {
+    justify-content: flex-start;
+    margin-top: 1.25rem;
+}
+
+@media (max-width: 1080px) {
+    .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+    .products-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .products-title {
+        max-width: 12ch;
+    }
+}
