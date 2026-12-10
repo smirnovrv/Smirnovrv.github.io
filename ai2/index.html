@@ -7,15 +7,12 @@
 	<meta name="yandex-verification" content="a403c6b4aa3331c5" />
     <title>1С в аренду — решение для экономии бюджета и удобства работы пользователей</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <!-- Шрифт Inter для читаемости -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap"
-        rel="stylesheet">
+    <!-- Onest + IBM Plex Mono -->
+    <link rel="stylesheet" href="fonts.css">
     <!-- Font Awesome 6 (бесплатные иконки) -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="studio.css">
     <!-- Yandex.Metrika counter -->
     <script type="text/javascript">
         (function(m,e,t,r,i,k,a){
@@ -34,81 +31,60 @@
 <body>
 
     <header class="header">
-        <div class="container">
-            <div class="logo"><i class="fas fa-cloud"></i> 1С‑Облако</div>
-            <div class="header-actions">
-                <a href="#cases" class="header-contact header-contact--cases">
-                    <i class="fas fa-briefcase" aria-hidden="true"></i> Кейсы
+        <div class="container header-inner">
+            <a class="logo" href="#top"><i class="fas fa-cloud" aria-hidden="true"></i> 1С‑Облако</a>
+            <input class="nav-toggle-input" type="checkbox" id="nav-toggle">
+            <label class="nav-toggle" for="nav-toggle"><span></span><span></span><span></span><span class="visually-hidden">Меню</span></label>
+            <nav class="site-nav" id="site-nav">
+                <a href="#rent-anatomy">Аренда</a>
+                <a href="#compare">Сравнение</a>
+                <a href="#pricing">Стоимость</a>
+                <a href="#cases">Кейсы</a>
+                <a href="stati.html">Статьи</a>
+                <a href="podklyuchenie.html">Инструкция</a>
+                <a href="dogovor-2027.pdf" download="Договор-2027.pdf">Договор</a>
+            </nav>
+            <div class="header-tools">
+                <a class="icon-btn" href="https://t.me/RV_Smirnov" target="_blank" rel="noopener noreferrer" aria-label="Telegram @RV_Smirnov">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.5 4.4 2.7 11.2c-1.3.5-1.3 1.2-.2 1.5l4.8 1.5 11.1-7c.5-.3 1-.1.6.2l-9 8.1-.3 4.8c.5 0 .7-.2 1-.5l2.4-2.3 5 3.7c.9.5 1.6.2 1.8-.9l3.3-15.4c.3-1.2-.4-1.7-1.7-1.3z"/></svg>
                 </a>
-                <a href="podklyuchenie.html" class="header-contact header-contact--guide">
-                    <i class="fas fa-book-open" aria-hidden="true"></i> Инструкция
+                <a class="icon-btn" href="https://max.ru/u/f9LHodD0cOIa-M9bdcclnV9Sy0dtqQRkIHLEJwt8Tp8bf-06lC7p9XwRAHo" target="_blank" rel="noopener noreferrer" title="Открыть приложение MAX в браузере">MAX</a>
+                <a class="btn btn-primary header-cta" href="https://t.me/RV_Smirnov" target="_blank" rel="noopener noreferrer">
+                    Telegram&nbsp;@RV_Smirnov <i class="fas fa-arrow-right" aria-hidden="true"></i>
                 </a>
-                <a href="stati.html" class="header-contact header-contact--articles">
-                    <i class="fas fa-newspaper" aria-hidden="true"></i> Статьи
-                </a>
-                <a href="dogovor-2027.pdf" class="header-contact header-contact--doc" download="Договор-2027.pdf">
-                    <i class="fas fa-file-download" aria-hidden="true"></i> Договор
-                </a>
-                <a href="#compare" class="header-contact header-contact--compare">
-                    <i class="fas fa-balance-scale" aria-hidden="true"></i> Сравнение
-                </a>
-                <a href="#pricing" class="header-contact header-contact--pricing">
-                    <i class="fas fa-calculator" aria-hidden="true"></i> Расчёт стоимости
-                </a>
-                <a href="https://t.me/RV_Smirnov" class="header-contact header-contact--telegram" target="_blank"
-                    rel="noopener noreferrer"><i class="fab fa-telegram" aria-hidden="true"></i>
-                    Telegram&nbsp;@RV_Smirnov</a>
-                <a href="https://max.ru/u/f9LHodD0cOIa-M9bdcclnV9Sy0dtqQRkIHLEJwt8Tp8bf-06lC7p9XwRAHo"
-                    class="header-contact header-contact--phone" target="_blank" rel="noopener noreferrer"
-                    title="Открыть приложение MAX в браузере"> Написать в MAX</a>
             </div>
         </div>
     </header>
 
-    <section class="hero-simple">
+    <section class="hero-simple" id="top">
         <div class="container">
             <div class="hero-simple-layout">
                 <div class="hero-simple-main">
+                    <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span>1С в аренду</p>
                     <h1 class="hero-simple-title">
-                        <span class="hero-simple-line">
-                            <span class="hero-simple-headline">Аренда 1С в облаке.</span>
-                            <span class="hero-simple-sub">Инструмент для старта, роста и развития вашего бизнеса</span>
-                        </span>
-                        <a href="podrobnee.html" class="hero-simple-cta">
-                            Подробнее <i class="fas fa-arrow-right" aria-hidden="true"></i>
-                        </a>
+                        <span class="hero-simple-headline">Аренда 1С в облаке.</span>
                     </h1>
+                    <p class="hero-simple-sub">Инструмент для старта, роста и развития вашего бизнеса</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="https://t.me/RV_Smirnov" target="_blank" rel="noopener noreferrer">
+                            Telegram @RV_Smirnov <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                        <a class="text-link" href="podrobnee.html">
+                            Подробнее <i class="fas fa-arrow-down" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                    <p class="hero-note">
+                        <a href="https://max.ru/u/f9LHodD0cOIa-M9bdcclnV9Sy0dtqQRkIHLEJwt8Tp8bf-06lC7p9XwRAHo" target="_blank" rel="noopener noreferrer">Написать в MAX</a>
+                    </p>
                 </div>
 
-                <figure class="hero-offer-image">
-                    <img src="img/1c-rent-programmer-offer.png?v=2"
-                        alt="Аренда 1С + живой программист — тариф 5000 ₽"
-                        width="800" height="1000" loading="lazy">
-                </figure>
-
-                <figure class="hero-offer-image">
-                    <img src="img/1c-programmer-work-offer.png?v=3"
-                        alt="Работа программиста — превращение хаоса данных в управляемые процессы"
-                        width="1024" height="1588" loading="lazy">
-                </figure>
-            </div>
-            <div class="service-intro-actions">
-                <a href="https://t.me/RV_Smirnov" class="service-intro-cta" target="_blank" rel="noopener noreferrer">
-                    <i class="fab fa-telegram" aria-hidden="true"></i> Telegram @RV_Smirnov
-                </a>
-                <!-- <a href="https://max.ru/u/f9LHodD0cOIa-M9bdcclnV9Sy0dtqQRkIHLEJwt8Tp8bf-06lC7p9XwRAHo" class="service-intro-cta service-intro-cta--secondary"
-                    target="_blank" rel="noopener noreferrer" title="Открыть приложение MAX в браузере">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="32" height="32">…</svg>
-                </a> -->
-                <a href="https://max.ru/u/f9LHodD0cOIa-M9bdcclnV9Sy0dtqQRkIHLEJwt8Tp8bf-06lC7p9XwRAHo"
-                    class="service-intro-cta service-intro-cta--max" target="_blank" rel="noopener noreferrer"
-                    title="Открыть приложение MAX в браузере">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                        <path
-                            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15l-5-5 1.41-1.41L11 14.17l7.59-7.59L20 8l-9 9z" />
-                    </svg>
-                    Написать в MAX
-                </a>
+                <div class="hero-media">
+                    <figure class="hero-offer-image">
+                        <img src="img/1c-rent-programmer-offer.png?v=2"
+                            alt="Аренда 1С + живой программист — тариф 5000 ₽"
+                            width="800" height="1000">
+                    </figure>
+                </div>
             </div>
         </div>
     </section>
@@ -587,6 +563,11 @@
                 <p class="programmer-work-lead">Программист 1С — его главная ценность: превращение хаоса данных
                     в управляемые процессы.</p>
             </header>
+            <figure class="section-offer">
+                <img src="img/1c-programmer-work-offer.png?v=3"
+                    alt="Работа программиста — превращение хаоса данных в управляемые процессы"
+                    width="1024" height="1588" loading="lazy">
+            </figure>
             <ul class="programmer-work-list">
                 <li>
                     <strong>Автоматизация рутины</strong>
@@ -852,7 +833,7 @@
 
     <div class="container">
         <div class="divider">
-            <span>⬇ САМЫЕ ЧАСТЫЕ ВОПРОСЫ ⬇</span>
+            <span>Самые частые вопросы</span>
         </div>
     </div>
 
@@ -1187,6 +1168,14 @@
     </footer>
 
     <script src="pricing-calculator.js"></script>
+    <script>
+        document.querySelectorAll(".site-nav a").forEach(function (link) {
+            link.addEventListener("click", function () {
+                var box = document.getElementById("nav-toggle");
+                if (box) box.checked = false;
+            });
+        });
+    </script>
 </body>
 
 </html>
