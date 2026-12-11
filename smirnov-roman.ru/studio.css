@@ -126,6 +126,7 @@ a {
     letter-spacing: -0.03em;
     color: var(--ink);
     text-decoration: none;
+    white-space: nowrap;
 }
 
 .logo i {
@@ -174,10 +175,10 @@ a {
     min-width: 40px;
     height: 40px;
     padding: 0 10px;
-    border: 1px solid var(--line);
+    border: 1px solid var(--cobalt);
     border-radius: var(--radius-sm);
-    background: var(--ivory);
-    color: var(--ink);
+    background: var(--cobalt);
+    color: var(--on-cobalt);
     text-decoration: none;
     font-size: 0.72rem;
     font-weight: 700;
@@ -185,8 +186,9 @@ a {
 }
 
 .icon-btn:hover {
-    border-color: var(--cobalt);
-    color: var(--cobalt);
+    border-color: var(--cobalt-hover);
+    background: var(--cobalt-hover);
+    color: var(--on-cobalt);
 }
 
 .nav-toggle-input {
@@ -233,7 +235,6 @@ a {
 }
 
 .btn-primary,
-.header-cta,
 .compare-plan-btn--rent,
 .pricing-btn--add,
 .guide-download-btn,
@@ -250,7 +251,6 @@ a {
 }
 
 .btn-primary:hover,
-.header-cta:hover,
 .compare-plan-btn--rent:hover,
 .pricing-btn--add:hover,
 .guide-download-btn:hover,
@@ -262,12 +262,6 @@ a {
     color: var(--on-cobalt);
     transform: none;
     box-shadow: none;
-}
-
-.header-cta {
-    padding: 10px 16px;
-    font-size: 0.92rem;
-    white-space: nowrap;
 }
 
 .text-link {
@@ -1502,10 +1496,6 @@ a {
         padding: 12px 0;
         width: 100%;
         background: #f3eee4;
-    }
-
-    .header-cta {
-        display: none;
     }
 
     .ig-extras-list,
