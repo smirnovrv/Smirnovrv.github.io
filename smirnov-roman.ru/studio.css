@@ -1766,15 +1766,6 @@ body {
     box-shadow: none;
 }
 
-.product-card-num {
-    margin-bottom: 12px;
-    font-family: var(--mono);
-    font-size: 0.78rem;
-    font-weight: 500;
-    letter-spacing: 0.08em;
-    color: var(--cobalt);
-}
-
 .product-card-title {
     font-size: 1.2rem;
     font-weight: 650;
