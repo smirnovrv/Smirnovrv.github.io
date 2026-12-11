@@ -1839,3 +1839,13 @@ body {
         max-width: 12ch;
     }
 }
+
+/* Feature lines under «Разработка ПО» were light slate from the old dark cards. */
+.rent-anatomy .ig-points li {
+    color: var(--ink);
+}
+
+.rent-anatomy .ig-point-icon,
+.rent-anatomy .ig-point-icon i {
+    color: var(--cobalt);
+}
