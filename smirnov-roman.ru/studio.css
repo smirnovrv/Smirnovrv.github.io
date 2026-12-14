@@ -48,6 +48,7 @@ body {
 body,
 .header,
 .hero-simple,
+.roles,
 .rent-anatomy,
 .compare,
 .compare-costs,
@@ -451,6 +452,7 @@ a {
 
 /* Sections */
 
+.roles,
 .rent-anatomy,
 .compare,
 .compare-costs,
@@ -1815,8 +1817,94 @@ body {
     }
 }
 
+.roles-header {
+    max-width: 40rem;
+    margin: 0 0 2rem;
+}
+
+.roles-title {
+    font-size: var(--h2);
+    font-weight: 750;
+    letter-spacing: -0.04em;
+    line-height: 1.08;
+    color: var(--ink);
+    margin: 0 0 0.85rem;
+}
+
+.roles-lead {
+    max-width: 42rem;
+    margin: 0;
+    font-size: var(--lead);
+    line-height: 1.5;
+    color: var(--muted);
+}
+
+.roles-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.role-card {
+    min-width: 0;
+    padding: 22px;
+    background: var(--ivory);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+}
+
+.role-card h3 {
+    margin: 0 0 14px;
+    font-size: 1.2rem;
+    font-weight: 650;
+    letter-spacing: -0.02em;
+    line-height: 1.25;
+    color: var(--ink);
+}
+
+.role-card ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.role-card li {
+    position: relative;
+    padding-left: 18px;
+    color: var(--muted);
+    font-size: 0.98rem;
+    line-height: 1.45;
+}
+
+.role-card li + li {
+    margin-top: 8px;
+}
+
+.role-card li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.55em;
+    width: 6px;
+    height: 6px;
+    border-radius: 1px;
+    background: var(--cobalt);
+}
+
+.role-card strong {
+    color: var(--ink);
+    font-weight: 650;
+}
+
+.role-card--note p {
+    margin: 0;
+    color: var(--muted);
+    line-height: 1.5;
+}
+
 @media (max-width: 700px) {
-    .products-grid {
+    .products-grid,
+    .roles-grid {
         grid-template-columns: 1fr;
     }
 
