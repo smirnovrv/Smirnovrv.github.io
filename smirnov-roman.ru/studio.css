@@ -1815,6 +1815,48 @@ body {
     }
 }
 
+#roles .roles-lead {
+    max-width: 42rem;
+    margin: 0;
+    font-size: var(--lead);
+    line-height: 1.5;
+    color: var(--muted);
+}
+
+#roles .rent-section ul {
+    max-width: 42rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#roles .rent-section li {
+    position: relative;
+    padding-left: 18px;
+    color: var(--ink);
+    font-size: 1.125rem;
+    line-height: 1.55;
+}
+
+#roles .rent-section li + li {
+    margin-top: 0.7rem;
+}
+
+#roles .rent-section li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.55em;
+    width: 6px;
+    height: 6px;
+    border-radius: 1px;
+    background: var(--cobalt);
+}
+
+#roles .rent-section strong {
+    font-weight: 650;
+}
+
 @media (max-width: 700px) {
     .products-grid {
         grid-template-columns: 1fr;
