@@ -7,6 +7,11 @@
     padding-bottom: 5.5rem;
 }
 
+.offer-page .offer-hero,
+.offer-page .offer-section {
+    scroll-margin-top: calc(var(--header-h) + 12px);
+}
+
 .offer-kicker {
     margin: 0 0 0.75rem;
     color: var(--cobalt);
@@ -408,6 +413,10 @@
     display: none;
 }
 
+.offer-page.js-sticky .offer-sticky {
+    display: none;
+}
+
 @media (max-width: 980px) {
     .offer-hero__grid,
     .offer-price,
@@ -428,7 +437,11 @@
 
 @media (max-width: 760px) {
     .offer-page main {
-        padding-bottom: 6.5rem;
+        padding-bottom: 2rem;
+    }
+
+    .offer-page .footer-mini {
+        padding-bottom: 5.5rem;
     }
 
     .offer-needed li {
@@ -436,7 +449,8 @@
         gap: 0.35rem;
     }
 
-    .offer-sticky {
+    .offer-sticky,
+    .offer-page.js-sticky .offer-sticky.is-visible {
         display: block;
         position: fixed;
         right: 0;
@@ -447,6 +461,10 @@
         background: rgba(243, 238, 228, 0.94);
         border-top: 1px solid var(--line);
         backdrop-filter: blur(12px);
+    }
+
+    .offer-page.js-sticky .offer-sticky {
+        display: none;
     }
 
     .offer-sticky .offer-btn {
