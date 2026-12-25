@@ -1706,6 +1706,7 @@ body {
     max-width: none;
     margin: 0 0 2.25rem;
     text-align: left;
+    container-type: inline-size;
 }
 
 .products-eyebrow {
@@ -1732,15 +1733,16 @@ body {
 }
 
 .products-title {
-    max-width: 16ch;
+    max-width: none;
     margin: 0;
-    font-size: var(--h1);
+    font-size: min(var(--h1), 5.9cqi);
     font-weight: 800;
     letter-spacing: -0.045em;
     line-height: 0.98;
     color: var(--ink);
     background: none;
     -webkit-text-fill-color: var(--ink);
+    white-space: nowrap;
 }
 
 .products-lead {
@@ -1971,10 +1973,6 @@ body {
     .product-card--secondary,
     .product-card--tertiary {
         grid-column: auto;
-    }
-
-    .products-title {
-        max-width: 12ch;
     }
 }
 
