@@ -1770,7 +1770,6 @@ body {
     display: grid;
     grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
     grid-template-areas:
-        "kicker list"
         "title list"
         "text list"
         "more list";
@@ -1792,16 +1791,6 @@ body {
     grid-column: span 2;
     padding: 18px 18px 16px;
     background: transparent;
-}
-
-.product-card-kicker {
-    grid-area: kicker;
-    margin: 0 0 0.7rem;
-    color: var(--cobalt);
-    font-size: 0.82rem;
-    font-weight: 650;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
 }
 
 .product-card-title {
@@ -1902,7 +1891,6 @@ body {
     .product-card--primary {
         grid-template-columns: 1fr;
         grid-template-areas:
-            "kicker"
             "title"
             "text"
             "list"
