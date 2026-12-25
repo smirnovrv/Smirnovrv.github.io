@@ -1754,6 +1754,24 @@ body {
     color: var(--muted);
 }
 
+.products-infographic {
+    margin: 1.35rem 0 0;
+    max-width: 46rem;
+}
+
+.products-infographic a {
+    display: block;
+}
+
+.products-infographic img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: #fff;
+}
+
 .products-grid {
     grid-template-columns: repeat(6, minmax(0, 1fr));
     gap: 16px;
