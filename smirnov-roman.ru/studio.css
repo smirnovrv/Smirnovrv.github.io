@@ -1745,15 +1745,6 @@ body {
     white-space: nowrap;
 }
 
-.products-lead {
-    max-width: 38rem;
-    margin: 1.35rem 0 0;
-    font-size: var(--lead);
-    font-weight: 400;
-    line-height: 1.5;
-    color: var(--muted);
-}
-
 .products-infographic {
     margin: 1.35rem 0 0;
     max-width: 46rem;
