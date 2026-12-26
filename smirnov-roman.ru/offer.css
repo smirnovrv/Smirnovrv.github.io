@@ -8,8 +8,37 @@
 }
 
 .offer-page .offer-hero,
-.offer-page .offer-section {
+.offer-page .offer-section,
+.offer-page #compare,
+.offer-page #pricing {
     scroll-margin-top: calc(var(--header-h) + 12px);
+}
+
+.offer-docs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 0.85rem;
+}
+
+.offer-more {
+    margin: 1.25rem 0 0;
+}
+
+.offer-more a {
+    color: var(--cobalt);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.offer-section--compare .compare-plans,
+.offer-section--compare .compare-table-wrap,
+.offer-section--compare .compare-summary {
+    margin-top: 1.5rem;
+}
+
+.offer-page .pricing-calculator {
+    margin-top: 0;
 }
 
 .offer-kicker {
