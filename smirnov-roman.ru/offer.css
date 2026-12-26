@@ -62,6 +62,41 @@
     align-items: start;
 }
 
+.offer-hero__title--wide {
+    max-width: 18ch;
+}
+
+.offer-hero__panel-list a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.offer-hero__panel-list a:hover {
+    color: var(--cobalt);
+}
+
+.offer-cloud--follow {
+    margin-top: 1.25rem;
+}
+
+.offer-ai-figure {
+    margin: 0 auto 1.5rem;
+    max-width: 602px;
+}
+
+.offer-ai-figure a {
+    display: block;
+}
+
+.offer-ai-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: #fff;
+}
+
 .offer-hero__title {
     margin: 0;
     max-width: 14ch;
@@ -455,7 +490,8 @@
         grid-template-columns: 1fr;
     }
 
-    .offer-hero__title {
+    .offer-hero__title,
+    .offer-hero__title--wide {
         max-width: none;
     }
 
