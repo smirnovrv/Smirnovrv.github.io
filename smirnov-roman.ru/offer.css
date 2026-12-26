@@ -80,8 +80,8 @@
 }
 
 .offer-ai-figure {
-    margin: 0 0 1.5rem;
-    max-width: none;
+    margin: 0 auto 1.5rem;
+    max-width: 602px;
 }
 
 .offer-ai-figure a {
