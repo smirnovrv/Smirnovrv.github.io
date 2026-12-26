@@ -1745,13 +1745,22 @@ body {
     white-space: nowrap;
 }
 
-.products-lead {
-    max-width: 38rem;
+.products-infographic {
     margin: 1.35rem 0 0;
-    font-size: var(--lead);
-    font-weight: 400;
-    line-height: 1.5;
-    color: var(--muted);
+    max-width: 46rem;
+}
+
+.products-infographic a {
+    display: block;
+}
+
+.products-infographic img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: #fff;
 }
 
 .products-grid {
