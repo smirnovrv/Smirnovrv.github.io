@@ -10,7 +10,8 @@
 .offer-page .offer-hero,
 .offer-page .offer-section,
 .offer-page #compare,
-.offer-page #pricing {
+.offer-page #pricing,
+.offer-page #zapis {
     scroll-margin-top: calc(var(--header-h) + 12px);
 }
 
@@ -471,6 +472,29 @@
 .offer-price__cta .offer-btn--ghost:hover {
     border-color: var(--on-cobalt);
     color: var(--on-cobalt);
+}
+
+.offer-audio {
+    max-width: 42rem;
+    padding: 1.1rem 1.2rem 1rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: #fff;
+}
+
+.offer-audio audio {
+    display: block;
+    width: 100%;
+}
+
+.offer-audio__meta {
+    margin: 0.75rem 0 0;
+}
+
+.offer-audio__meta a {
+    color: var(--cobalt);
+    font-weight: 600;
+    text-decoration: none;
 }
 
 .offer-sticky {
