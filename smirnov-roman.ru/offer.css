@@ -235,6 +235,10 @@
     padding: clamp(2.4rem, 5vw, 4.2rem) 0;
 }
 
+.offer-section--zapis {
+    padding-top: clamp(1.6rem, 3.5vw, 2.6rem);
+}
+
 .offer-section__head {
     max-width: 42rem;
     margin-bottom: 1.8rem;
