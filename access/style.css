@@ -1,0 +1,39 @@
+/* Draft-only layout for the Access landing. Shared look comes from the main site stylesheets. */
+
+.access-page .access-hero__title {
+    max-width: 18ch;
+}
+
+.access-page .offer-hero__lead {
+    max-width: 40rem;
+}
+
+.access-page .offer-hero__panel-list a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.access-page .offer-hero__panel-list a:hover {
+    color: var(--cobalt);
+}
+
+.access-page main {
+    padding-bottom: 2rem;
+}
+
+@media (max-width: 980px) {
+    .access-page .access-hero__title {
+        max-width: none;
+    }
+}
+
+@media (max-width: 760px) {
+    .access-page .offer-hero__actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .access-page .offer-btn {
+        width: 100%;
+    }
+}
